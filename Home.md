@@ -1,6 +1,7 @@
 Welcome to the spdk wiki!
 
 ./build/examples/hello_bdev -c ./examples/bdev/hello_world/bdev.json -b Malloc0
+```
 [2025-01-13 21:09:24.815282] nvc/ftl_nvc_dev.c:  46:ftl_nv_cache_device_register: *NOTICE*: Registered NV cache device, name: bdev
 [2025-01-13 21:09:24.815691] nvc/ftl_nvc_dev.c:  46:ftl_nv_cache_device_register: *NOTICE*: Registered NV cache device, name: bdev-non-vss
 [2025-01-13 21:09:24.817332] base/ftl_base_dev.c:  48:ftl_base_device_register: *NOTICE*: [FTL] Registered base device, name: base_bdev
@@ -15,8 +16,8 @@ Welcome to the spdk wiki!
 [2025-01-13 21:09:25.049995] hello_bdev.c: 117:write_complete: *NOTICE*: bdev io write completed successfully
 [2025-01-13 21:09:25.050005] hello_bdev.c:  84:hello_read: *NOTICE*: Reading io
 [2025-01-13 21:09:25.050014] hello_bdev.c:  65:read_complete: *NOTICE*: Read string from bdev : Hello World!
-
 [2025-01-13 21:09:25.050024] hello_bdev.c:  74:read_complete: *NOTICE*: Stopping app
+```
 
 
 
